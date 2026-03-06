@@ -12,7 +12,7 @@ const DevinPermanentFlagsAPI = {
         // Create session
         const session = await this.createSession({
             name: `Enable ${feature.name} permanently`,
-            repository: 'https://github.com/toby-drinkall/mario-feature-flags-demo-cog.git',
+            repository: 'https://github.com/tobydrinkall/mario-feature-flags-demo-cog.git',
         });
 
         // Define the enable task
@@ -239,7 +239,7 @@ Return this JSON structure:
         // Create session
         const session = await this.createSession({
             name: `Recover ${feature.name} to active state`,
-            repository: 'https://github.com/toby-drinkall/mario-feature-flags-demo-cog.git',
+            repository: 'https://github.com/tobydrinkall/mario-feature-flags-demo-cog.git',
         });
 
         // Define the recovery task
